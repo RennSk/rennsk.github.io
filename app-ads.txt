@@ -1,0 +1,4 @@
+# app-ads.txt for Guess the Rule
+# Replace pub-XXXXXXXXXXXXXXXX with your AdMob publisher ID
+# (AdMob console -> Settings -> Account information), then uncomment:
+# google.com, pub-XXXXXXXXXXXXXXXX, DIRECT, f08c47fec0942fa0
